@@ -1,2 +1,2 @@
 # Python-para-Data-Science-Alura-Store
-Tercer Challenger dedicado a Data Science.
+Tercer Challenge dedicado a Data Science.
