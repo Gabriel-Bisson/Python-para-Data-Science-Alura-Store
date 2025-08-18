@@ -9,13 +9,13 @@ Se utilizan dos fuentes de datos (`tienda_1.csv` y `tienda_2.csv`) para unificar
 ---
 
 ## 📂 Estructura del Proyecto
-
+```
 ├── tienda_1.csv # Datos de ventas de la primera tienda
 ├── tienda_2.csv # Datos de ventas de la segunda tienda
 ├── analisis_tiendas.ipynb # Notebook con todo el análisis
 ├── requirements.txt # Librerías necesarias
 └── README.md # Documentación del proyecto
-
+```
 
 ---
 
